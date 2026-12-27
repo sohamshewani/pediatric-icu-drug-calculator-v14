@@ -1,0 +1,9 @@
+#! /usr/bin/env python
+import unittest
+class TestDrugCalculator(unittest.TestCase):
+    def test_calculate_dose(self):
+        from src.drug_calculator import DrugCalculator
+        calculator = DrugCalculator()
+        self.assertEqual(calculator.calculate_dose(10, 2), 5)
+if __name__ == '__main__':
+    unittest.main()

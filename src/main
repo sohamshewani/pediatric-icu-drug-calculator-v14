@@ -1,0 +1,9 @@
+#! /usr/bin/env c++
+extern "C" {
+#include <iostream>
+int main() {
+std::cout << "Pediatric ICU Drug Calculator Running..." << std::endl;
+system("./drug_calculator");
+return 0;
+}
+}
